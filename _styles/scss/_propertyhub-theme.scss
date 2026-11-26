@@ -1,0 +1,68 @@
+/*=================================================================
+  PropertyHub brand theme overrides
+  Loaded LAST from main.scss. Colours only - no layout/behaviour.
+  Palette: Navy #142438 | Slate #304B68 | Gold #C5A46D
+           Warm White #F7F6F2 | White #FFFFFF | Charcoal #252B33
+  See CLAUDE.md > "Theme system".
+==================================================================*/
+
+body { color: var(--text-color); }
+p, .text, .paragraph { color: var(--text-color); }
+::selection { background: var(--accent-color); color: var(--primary-color); }
+
+/* Button hover sweep is gold, so hover text must be navy for contrast */
+.ud-btn:hover, .btn-gray:hover, .btn-dark:hover, .btn-thm:hover, .btn-thm2:hover,
+.btn-thm3:hover, .btn-thm-border:hover, .btn-white:hover, .btn-light-gray:hover,
+.btn-transparent:hover, .btn-transparent2:hover { color: var(--primary-color); }
+.btn-thm:hover, .btn-dark:hover { border-color: var(--accent-color); }
+.btn-thm2 { background-color: rgba(197, 164, 109, 0.18); color: var(--primary-color); }
+
+/* Gold accent for highlight words / decorative icons (large or non-text) */
+.text-thm, .color-primary, .section_title span, .banner-wrapper .sep,
+.banner-wrapper .current-number, .iconbox-style6 .icon, .walkscore .icon,
+.top-specs-icon, .why-chose-list .list-one .list-icon, .pricing_packages_top .pricing_save3,
+.table-style2 .t-body .check_circle_close { color: var(--accent-color) !important; }
+.section_top_heading::before { background: var(--accent-color); }
+.iconbox-style6 .title { color: var(--primary-color); }
+
+/* Tags / badges: navy with gold text */
+.list-tag, .agency-style1 .tag { background-color: var(--primary-color) !important; color: var(--accent-color) !important; }
+
+/* Hover states that used the old red background with white text */
+.iconbox-style4:hover, .iconbox-style5:hover, .iconbox-style7:hover, .iconbox-style9:hover,
+.apartment-category:hover .icon, .why-chose-list .list-one:hover .list-icon,
+.sp-v5-property-details .icon:hover, .video-icon:hover { background-color: var(--primary-color); color: var(--accent-color); }
+.iconbox-style5 .icon, .apartment-category .icon { background-color: var(--primary-color); color: var(--accent-color); }
+
+/* Active tabs / pagination: navy + gold underline feel */
+.ps-v4-hero-tab .nav-link.active, .ps-v4-hero-tab.at-v5 .nav-link.active,
+.mbp_pagination .page-item.active .page-link { background-color: var(--primary-color); color: var(--accent-color); }
+
+/* Header & menu */
+.menuActive, a.mm-listitem__text:hover { color: var(--primary-color) !important; }
+a.mm-listitem__text:hover { border-left-color: var(--accent-color) !important; }
+header .menu-btn:hover, header.nav-homepage-style.sticky .menu-btn:hover {
+  background-color: var(--primary-color); border-color: var(--primary-color); color: var(--accent-color);
+}
+
+/* Links: navy text with gold hover is hard to read on white, so use slate */
+a:hover, .btn:hover { color: var(--secondary-color); }
+
+/* DARK SECTIONS (navy background): everything accent becomes gold/white */
+.footer-style1 a:hover, .footer-style1 .link-style1 a:hover, .footer-widget a:hover { color: var(--accent-color) !important; }
+.footer-style1 .social-icon:hover, .footer-style1 .app-info:hover { background-color: var(--accent-color); color: var(--primary-color); }
+.footer-style1 .social-icon:hover i { color: var(--primary-color); }
+.footer-style1, .footer-style1 .footer-widget { background-color: var(--primary-color); }
+.footer-widget .info-title { color: rgba(247, 246, 242, 0.7); }
+.footer-style1 .title, .footer-style1 h5, .footer-style1 h6 { color: #ffffff; }
+.social-icon:hover { background-color: var(--accent-color); }
+
+/* Dashboard sidebar (navy) */
+.ps-menu-button.active, .ps-sidebar-root .ps-menuitem-root.active > .ps-menu-button span { color: var(--accent-color) !important; }
+.sidebar-close-icon:hover, .scrollToHome:hover { background-color: var(--accent-color); color: var(--primary-color); }
+.scrollToHome { border-color: var(--accent-color); color: var(--accent-color); }
+
+/* Soft tints that used the old red wash */
+.blockquote-style1 { background-color: rgba(197, 164, 109, 0.12); border-left-color: var(--accent-color); }
+.bgc-thm { background-color: var(--primary-color); }
+.nearby .rating.style2 { outline-color: var(--accent-color); }
