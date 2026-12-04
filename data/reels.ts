@@ -14,12 +14,58 @@ export interface Reel {
 }
 
 export const REELS: Reel[] = [
-  { id: 1, title: "Under Construction Visit", tag: "Site Tour", url: "https://www.youtube.com/shorts/JDZ-lyfNxGI", thumb: "" },
-  { id: 2, title: "Revanta Fortune Walkthrough", tag: "Project Highlight", url: "https://www.youtube.com/shorts/oyDlqIBOLV0", thumb: "" },
-  { id: 3, title: "Aerial View – New Township", tag: "Drone Shot", url: "https://www.youtube.com/shorts/rY4kCFsqmF8", thumb: "" },
-  { id: 4, title: "Hard-Hat Site Inspection", tag: "Behind the Scenes", url: "https://www.youtube.com/shorts/HojQXA-BJxk", thumb: "" },
-  { id: 5, title: "Ready-to-Move Homes", tag: "Possession Ready", url: "https://www.youtube.com/shorts/2YVho1r6tXg", thumb: "" },
-  { id: 6, title: "Construction Progress Update", tag: "Site Tour", url: "https://www.youtube.com/shorts/I7lNfzks11A", thumb: "" },
-  { id: 7, title: "Ready-to-Move Homes", tag: "Possession Ready", url: "https://www.youtube.com/shorts/qAfA1UYnajk", thumb: "" },
-  { id: 8, title: "Hard-Hat Site Inspection", tag: "Behind the Scenes", url: "https://www.youtube.com/shorts/ZBfjkii0WBw", thumb: "" },
+  {
+    id: 1,
+    title: "Is Now the Right Time to Buy Property?",
+    tag: "Buying Guide",
+    url: "https://www.youtube.com/shorts/CyvkCXsy-y4",
+    thumb:
+      "/assets/images/shorts-thumbnail/is-now-the-right-time-to-buy-property.png",
+  },
+  {
+    id: 2,
+    title: "Upcoming Infrastructure Projects in Navi Mumbai",
+    tag: "Infrastructure Update",
+    url: "https://www.youtube.com/shorts/CyvkCXsy-y4",
+    thumb:
+      "/assets/images/shorts-thumbnail/navi-mumbai-infrastructure-growth-spotlight.png",
+  },
+  {
+    id: 3,
+    title: "Navi Mumbai Real Estate Growth",
+    tag: "Market Insights",
+    url: "https://www.youtube.com/shorts/CyvkCXsy-y4",
+    thumb: "/assets/images/shorts-thumbnail/navi-mumbai-real-estate-growth.png",
+  },
+  {
+    id: 4,
+    title: "Rent vs Buy – Which Is Better in 2026?",
+    tag: "Property Advice",
+    url: "https://www.youtube.com/shorts/CyvkCXsy-y4",
+    thumb:
+      "/assets/images/shorts-thumbnail/rent-vs-buy-2026-housing-choice.png",
+  },
+  {
+    id: 5,
+    title: "Top 5 Areas in Navi Mumbai with Higher Rental Demand",
+    tag: "Investment Guide",
+    url: "https://www.youtube.com/shorts/CyvkCXsy-y4",
+    thumb: "/assets/images/shorts-thumbnail/top-5-navi-mumbai-areas.png",
+  },
+  {
+    id: 6,
+    title: "Hidden Costs of Buying a New Flat",
+    tag: "Buying Guide",
+    url: "https://www.youtube.com/shorts/CyvkCXsy-y4",
+    thumb:
+      "/assets/images/shorts-thumbnail/hidden-costs-of-buying-a-new-flat.png",
+  },
+  {
+    id: 7,
+    title: "Why Privacy Is the New Status Symbol in Housing?",
+    tag: "Luxury Living",
+    url: "https://www.youtube.com/shorts/CyvkCXsy-y4",
+    thumb:
+      "/assets/images/shorts-thumbnail/luxury-balcony-privacy-at-sunset.png",
+  },
 ];

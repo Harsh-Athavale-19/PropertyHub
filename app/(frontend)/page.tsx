@@ -33,7 +33,7 @@ const Home = async () => {
     },
     {
       id: "2",
-      image: "/assets/images/banners/birla-taranya.webp",
+      image: "/assets/images/banners/golden-sunset-over-navi-mumbai.png",
       alt: "Alliaance The View",
       slug: "alliaance-the-view",
     },
