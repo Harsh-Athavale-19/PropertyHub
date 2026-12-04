@@ -21,6 +21,11 @@ const Footer = () => {
                   className="mb40"
                   src="/assets/images/logo/propertyhub-logo-white.png"
                   alt=""
+                  style={{
+                    width: "200px",
+                    height: "auto",
+                    objectFit: "contain",
+                  }}
                 />
               </Link>
               <ContactMeta />

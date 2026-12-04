@@ -20,12 +20,14 @@ const DefaultHeader = () => {
     // cleanup — component unmount hone par listener hata do (memory leak se bachne ke liye)
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-  
+
   return (
     <>
       <header
         className={`header-nav nav-homepage-style light-header menu-home4 main-menu ${
-          isSticky ? "sticky-header" : "" } `}>
+          isSticky ? "sticky-header" : ""
+        } `}
+      >
         <nav className="posr">
           <div className="container posr menu_bdrt1">
             <div className="row align-items-center justify-content-between">
@@ -34,20 +36,30 @@ const DefaultHeader = () => {
                   <div className="logos mr40">
                     <Link className="header-logo logo1" href="/">
                       <Image
+                        src="/assets/images/logo/propertyhub-logo.png"
                         width={200}
                         height={100}
                         loading="eager"
-                        src="/assets/images/logo/propertyhub-logo.png"
                         alt="Header Logo"
+                        style={{
+                          width: "200px",
+                          height: "auto",
+                          objectFit: "contain",
+                        }}
                       />
                     </Link>
                     <Link className="header-logo logo2" href="/">
                       <Image
+                        src="/assets/images/logo/propertyhub-logo.png"
                         width={200}
                         height={100}
                         loading="eager"
-                        src="/assets/images/logo/propertyhub-logo.png"
                         alt="Header Logo"
+                        style={{
+                          width: "200px",
+                          height: "auto",
+                          objectFit: "contain",
+                        }}
                       />
                     </Link>
                   </div>

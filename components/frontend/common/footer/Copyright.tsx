@@ -45,12 +45,12 @@ const Footer = () => {
             <p className="footer-menu ff-heading text-gray">
               Designed & Developed by{" "}
               <a
-                href="https://letsdigin.in/"
+                href="https://harshashokathavale.in/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-white"
               >
-                DigIN Media
+                Harsh Athavale
               </a>
             </p>
           </div>

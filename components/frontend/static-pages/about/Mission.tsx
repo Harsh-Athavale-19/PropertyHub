@@ -17,7 +17,7 @@ const Mission = () => {
     },
     {
       icon: "flaticon-secure-payment",
-      title: "Trusted by HNIs",
+      title: "Trusted by NRIs",
       description: "Corporates & NRI Investors",
     },
   ];

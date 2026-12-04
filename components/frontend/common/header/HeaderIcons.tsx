@@ -37,37 +37,37 @@ const HeaderIcons = () => {
   const icons = [
     {
       icon: "fa-solid fa-phone",
-      url: "tel:+919130307464",
+      url: "tel:+910000000000",
       label: "Call us",
     },
     {
       icon: "fa-brands fa-youtube",
-      url: "https://youtube.com/@aristorealestateconsultants",
+      url: "https://youtube.com/",
       label: "YouTube",
     },
     {
       icon: "fa-brands fa-facebook",
-      url: "https://www.facebook.com/aristo0909/",
+      url: "https://www.facebook.com/",
       label: "Facebook",
     },
     {
       icon: "fa-brands fa-instagram",
-      url: "https://www.instagram.com/aristo_real_estate_consultants/",
+      url: "https://www.instagram.com/",
       label: "Instagram",
     },
     {
       icon: "fa-brands fa-linkedin",
-      url: "https://www.linkedin.com/company/aristo-real-estate-consultants/",
+      url: "https://www.linkedin.com/",
       label: "LinkedIn",
     },
     {
       icon: "fa-brands fa-x-twitter",
-      url: "https://x.com/aristo7464",
+      url: "https://x.com/",
       label: "X",
     },
     {
       icon: "fa-brands fa-threads",
-      url: "https://www.threads.com/@aristo_real_estate_consultants",
+      url: "https://www.threads.com/",
       label: "Threads",
     },
   ];

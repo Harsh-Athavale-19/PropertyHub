@@ -10,7 +10,7 @@ const ServicesPage = () => {
       <section
         className="breadcumb-section2 p-0"
         style={{
-          backgroundImage: 'url("/assets/images/innerpages/backgrounds/header-bg-005.jpg")',
+          backgroundImage: 'url("/assets/images/home/sealink.png")',
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
@@ -73,8 +73,8 @@ const ServicesPage = () => {
                   width={600}
                   height={400}
                   priority
-                  className="cover"
-                  src={"/assets/images/home/aristo-why-choose.jpeg"}
+                  className="cover img-fluid"
+                  src={"/assets/images/home/meeting.png"}
                   alt="why chosse"
                 />
               </div>
@@ -108,7 +108,7 @@ const ServicesPage = () => {
       <section
         className="services-cta position-relative"
         style={{
-          backgroundImage: 'url("/assets/images/home/aristo-why-choose.jpeg")',
+          backgroundImage: 'url("/assets/images/home/sealink.png")',
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",

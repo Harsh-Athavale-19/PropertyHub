@@ -54,23 +54,12 @@ const ContactPage = () => {
                 </div>
                 <h6 className="mb-2">Call Us</h6>
                 <a
-                  href="tel:02227560408"
+                  href="tel:=91 0000000000"
                   className="d-block text-dark text-decoration-none"
                 >
-                  022 2756 0408
+                 +91 00000 00000
                 </a>
-                <a
-                  href="tel:02227570408"
-                  className="d-block text-dark text-decoration-none"
-                >
-                  022 2757 0408
-                </a>
-                <a
-                  href="tel:+919130307464"
-                  className="d-block text-dark text-decoration-none"
-                >
-                  +91 9130307464
-                </a>
+
               </div>
             </div>
 
@@ -85,8 +74,7 @@ const ContactPage = () => {
                 </div>
                 <h6 className="mb-2">Visit Us</h6>
                 <p className="text mb-0">
-                  B 408 & 409, Mahaavir Icon, Plot 89 &amp; 90, Sector 15, CBD
-                  Belapur, Navi Mumbai 400614.
+                 Lorem ipsum, dolor sit amet consectetur  Animi repellendus numquam nobis quas .
                 </p>
               </div>
             </div>
@@ -143,8 +131,8 @@ const ContactPage = () => {
               <div className="contact-map-wrap h-100 rounded-4 overflow-hidden">
                 <iframe
                   title="PropertyHub Office Location"
-                  // src="https://www.google.com/maps?q=Mahaavir+Icon+Sector+15+CBD+Belapur+Navi+Mumbai&output=embed"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3772.2182564736618!2d73.03458717593519!3d19.01010185403657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c307ab9eccbd%3A0xae52ece683757b69!2sAristo%20Real%20Estate%20Consultants!5e0!3m2!1sen!2sin!4v1788756792962!5m2!1sen!2sin"
+                  src="https://www.google.com/maps?q=Mumbai&output=embed"
+                  // src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3772.2182564736618!2d73.03458717593519!3d19.01010185403657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c307ab9eccbd%3A0xae52ece683757b69!2sAristo%20Real%20Estate%20Consultants!5e0!3m2!1sen!2sin!4v1788756792962!5m2!1sen!2sin"
                   width="100%"
                   height="100%"
                   style={{ border: 0, minHeight: "450px" }}

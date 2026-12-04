@@ -101,3 +101,7 @@
 .submenu-arrow.rotated {
   transform: rotate(180deg);
 }
+
+.ud-btn:hover{
+  color: #fff;
+}

@@ -72,6 +72,11 @@ const MobileMenu = () => {
                   height={50}
                   src="/assets/images/logo/propertyhub-logo.png"
                   alt="logo"
+                  style={{
+                    width: "180px",
+                    height: "auto",
+                    objectFit: "contain",
+                  }}
                 />
               </Link>
 

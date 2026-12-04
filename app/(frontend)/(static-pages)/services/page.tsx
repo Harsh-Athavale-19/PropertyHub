@@ -208,7 +208,7 @@ const ServicesPage = () => {
       <section
         className="services-cta position-relative"
         style={{
-          backgroundImage: 'url("/assets/images/home/aristo-why-choose.jpeg")',
+          backgroundImage: 'url("/assets/images/home/sealink.png")',
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",

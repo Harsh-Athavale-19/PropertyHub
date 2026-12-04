@@ -10,7 +10,8 @@ const AboutPage = () => {
       <section
         className="breadcumb-section2 p-0"
         style={{
-          backgroundImage: 'url("/assets/images/innerpages/backgrounds/header-bg-001.jpg")',
+          backgroundImage:
+            'url("/assets/images/innerpages/backgrounds/header-bg-001.jpg")',
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
@@ -51,19 +52,22 @@ const AboutPage = () => {
                 subtitle={""}
               />
               <p className="text mb25">
-                PropertyHub was established in the year 1999
-                with an objective to provide professional property consultancy
-                services to its clients in and around Navi Mumbai. We are widely
-                regarded as the market leader for high quality commercial and
-                residential property services. We’re passionate about property.
+                PropertyHub is dedicated to transforming the way people
+                discover, buy, sell and invest in real estate across Navi
+                Mumbai. With extensive industry knowledge and a deep
+                understanding of the local property market, we offer
+                comprehensive residential and commercial real estate solutions
+                designed to meet the diverse needs of individuals, businesses
+                and investors.
               </p>
               <p className="text mb55">
-                We aim to be progressive in our thinking. And above all, we are
-                professional in everything we do, which is why we are known as
-                trusted property agency and consultancy in Navi Mumbai. Besides,
-                the company provides in-depth analysis, to-the-point assessment
-                and special guidance to its clients, who intend to invest in the
-                real estate business.
+                Our approach is built on trust, transparency and a commitment to
+                excellence. From identifying the right property to evaluating
+                investment opportunities, we provide expert insights,
+                personalized assistance and dependable guidance at every stage.
+                At PropertyHub, we don't just deal in properties; we help create
+                opportunities, secure investments and turn real estate
+                aspirations into reality.
               </p>
             </div>
             <div className="col-lg-6">
@@ -72,19 +76,14 @@ const AboutPage = () => {
                   width={600}
                   height={400}
                   priority
-                  className="cover"
-                  src={"/assets/images/home/aristo-why-choose.jpeg"}
-                  alt="why chosse"
+                  className="img-fluid w-100"
+                  style={{
+                    height: "auto",
+                    objectFit: "cover",
+                  }}
+                  src={"/assets/images/home/meeting.png"}
+                  alt="why choose"
                 />
-                {/* <Link href="/">
-                        <div className="iconbox-style5 d-flex align-items-center">
-                          <span className="icon flaticon-home flex-shrink-0" />
-                          <div className="iconbox-content flex-shrink-1 ms-2">
-                            <p className="text mb-0">Total Units</p>
-                            <h4 className="title mb-0">5000+</h4>
-                          </div>
-                        </div>
-                      </Link> */}
               </div>
             </div>
             <div className="row mt-4 pt-2">
@@ -111,7 +110,7 @@ const AboutPage = () => {
                   height={685}
                   priority
                   className="w-100 h-100 cover"
-                  src={"/assets/images/home/aristo-why-choose.jpeg"}
+                  src={"/assets/images/home/family-home-tour.png"}
                   alt="why chosse"
                 />
                 {/* <Link href="/">
@@ -187,15 +186,21 @@ const AboutPage = () => {
                 keys.
               </p>
             </div>
-            <div className="col-lg-6">
-              <div className="position-relative mb30-md">
+            <div className="col-lg-6 d-flex align-items-center justify-content-center">
+              <div className="position-relative mb30-md w-100 text-center">
                 <Image
                   width={400}
-                  height={200}
+                  height={100}
                   priority
-                  className="cover"
+                  className="img-fluid mw-100"
+                  style={{
+                    width: "100%",
+                    maxWidth: "400px",
+                    height: "auto",
+                    objectFit: "contain",
+                  }}
                   src={"/assets/images/logo/propertyhub-logo.png"}
-                  alt="why chosse"
+                  alt="why choose"
                 />
               </div>
             </div>

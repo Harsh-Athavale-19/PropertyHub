@@ -4,32 +4,32 @@ const Social = () => {
   const socialIcons = [
     {
       icon: "fab fa-facebook-f",
-      url: "https://www.facebook.com/aristo0909/",
+      url: "https://www.facebook.com/",
       label: "Facebook",
     },
     {
       icon: "fab fa-instagram",
-      url: "https://www.instagram.com/aristo_real_estate_consultants/",
+      url: "https://www.instagram.com/",
       label: "Instagram",
     },
     {
       icon: "fab fa-linkedin-in",
-      url: "https://www.linkedin.com/company/aristo-real-estate-consultants/",
+      url: "https://www.linkedin.com/",
       label: "LinkedIn",
     },
     {
       icon: "fab fa-youtube",
-      url: "https://youtube.com/@aristorealestateconsultants",
+      url: "https://youtube.com/",
       label: "YouTube",
     },
     {
       icon: "fab fa-x-twitter",
-      url: "https://x.com/aristo7464",
+      url: "https://x.com/",
       label: "X",
     },
     {
       icon: "fab fa-threads",
-      url: "https://www.threads.com/@aristo_real_estate_consultants",
+      url: "https://www.threads.com/",
       label: "Threads",
     },
   ];

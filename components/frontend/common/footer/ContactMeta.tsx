@@ -4,21 +4,21 @@ const ContactMeta = () => {
   const contactInfoList = [
     {
       title: "Get in Touch",
-      phone: "+919130307464",
+      phone: "+910000000000",
       phoneLink: "tel:+919130307464", // Changed phoneLink to tel: URI
     },
     {
       title: "Email Us",
-      mail: "info@aristouniversal.com",
-      mailLink: "mailto:info@aristouniversal.com", // Changed mailLink to direct email address
+      mail: "info@example.com",
+      mailLink: "mailto:info@example.com", // Changed mailLink to direct email address
     },
     {
       title: "Visit Us",
-      address: "Mahavir Icon, B 408 & 409, Plot 89 & 90, Sector 15, CBD Belapur, Navi Mumbai, Maharashtra 400614",
+      address: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minima ducimus ea accusamus quam a placeat.",
      
     },
   ];
-// 022 2756 0408 / 022 2757 0408/ +919130307464
+
   return (
     <div className="row mb-4 mb-lg-5">
       {contactInfoList.map((contact, index) => (
