@@ -4,6 +4,7 @@ import { PutObjectCommand } from "@aws-sdk/client-s3";
 import { r2Client, R2_BUCKET } from "@/lib/r2";
 import { isRequestFromOurApp } from "@/lib/api-security";
 import { makeSlug } from "@/lib/slugify"; // ← added
+import { requireAdminWrite } from "@/lib/session";
 
 const ALLOWED_FOLDERS = [
   "projects",
@@ -41,6 +42,16 @@ function makeSafeFileName(originalName: string): string {
 export async function POST(request: NextRequest) {
   if (!isRequestFromOurApp(request)) {
     return NextResponse.json({ error: "Not authorized" }, { status: 401 });
+  }
+
+  // Must be a logged-in real admin (demo/recruiter users are read-only).
+  try {
+    await requireAdminWrite();
+  } catch (error) {
+    return NextResponse.json(
+      { error: error instanceof Error ? error.message : "Not authorized" },
+      { status: 403 },
+    );
   }
 
   const formData = await request.formData();

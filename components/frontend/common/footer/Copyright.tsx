@@ -35,6 +35,10 @@ const Footer = () => {
                 className="text-white"
               ></a>
               . All rights reserved
+              <span className="mx-2">|</span>
+              <a href="/login" className="text-white">
+                Admin Demo
+              </a>
             </p>
           </div>
         </div>

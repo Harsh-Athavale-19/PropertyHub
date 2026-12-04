@@ -1,6 +1,7 @@
 "use server";
 
 import prisma from "@/lib/prisma";
+import { requireAdminWrite } from "@/lib/session";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { makeSlug } from "@/lib/slugify";
@@ -86,6 +87,7 @@ function buildBaseData(data: ProjectFormData, slug: string) {
 }
 
 export async function createProject(data: ProjectFormData) {
+  await requireAdminWrite();
   const slug = makeSlug(data.title);
 
   // Duplicate check on both title and slug
@@ -123,6 +125,7 @@ export async function createProject(data: ProjectFormData) {
 }
 
 export async function updateProject(id: string, data: ProjectFormData) {
+  await requireAdminWrite();
   const slug = makeSlug(data.title);
 
   const existingProject = await prisma.project.findFirst({
@@ -166,6 +169,7 @@ export async function updateProject(id: string, data: ProjectFormData) {
 }
 
 export async function deleteProject(id: string) {
+  await requireAdminWrite();
   // Configurations are cleaned up automatically because of onDelete: Cascade
   // in the schema. Many-to-many links are cleaned up by Prisma/Postgres too.
   await prisma.project.delete({ where: { id } });

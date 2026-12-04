@@ -1,6 +1,7 @@
 "use server";
 
 import prisma from "@/lib/prisma";
+import { requireAdminWrite } from "@/lib/session";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 
@@ -10,6 +11,7 @@ type AmenityFormData = {
 };
 
 export async function createAmenity(data: AmenityFormData) {
+  await requireAdminWrite();
   const existingAmenity = await prisma.amenity.findFirst({
     where: { name: data.name },
   });
@@ -30,6 +32,7 @@ export async function createAmenity(data: AmenityFormData) {
 }
 
 export async function updateAmenity(id: string, data: AmenityFormData) {
+  await requireAdminWrite();
   const existingAmenity = await prisma.amenity.findFirst({
     where: { name: data.name, NOT: { id } },
   });
@@ -51,6 +54,7 @@ export async function updateAmenity(id: string, data: AmenityFormData) {
 }
 
 export async function deleteAmenity(id: string) {
+  await requireAdminWrite();
   await prisma.amenity.delete({ where: { id } });
   revalidatePath("/dashboard/amenities");
 }

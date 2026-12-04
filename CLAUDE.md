@@ -76,6 +76,19 @@ These are real-world identifiers, not branding, so they were not invented/replac
 - `prisma/migrations/20260713161921_aristo_projects_schema` folder name kept: renaming breaks Prisma migration history.
 - Google Maps embed on contact page still points to the old office location (same address).
 
+## 10. Demo mode (read-only admin for recruiters) - added 2026-12-04
+This is the ONE intentional functional addition after the rebrand (owner asked for it).
+Goal: portfolio visitors/recruiters can see the admin dashboard but cannot change anything.
+- "View Admin Dashboard Demo" button on `/login` (`components/auth/LoginForm.tsx`) + "Admin Demo" link in footer (`components/frontend/common/footer/Copyright.tsx`) log in as the public demo user.
+- Demo user = email in `NEXT_PUBLIC_DEMO_EMAIL` (default `demo@propertyhub.com`), password `NEXT_PUBLIC_DEMO_PASSWORD`. Public on purpose. Created once with `npx tsx scripts/create-demo-user.ts`.
+- `lib/demo.ts`: `DEMO_EMAIL`, `isDemoEmail()`. `lib/session.ts`: `requireAdminWrite()` = must be logged in AND not demo.
+- EVERY write server action (`app/(admin)/dashboard/*/actions.ts`: create/update/delete) calls `await requireAdminWrite()` first. Any NEW write action must do the same.
+- `app/api/upload/route.ts` also calls `requireAdminWrite()` (the old `x-internal-api-key` is public in the browser bundle, so it is not real protection).
+- `lib/auth.ts`: public sign-up is disabled (`disableSignUp` unless `ALLOW_SIGNUP=true`); a before-hook stops the demo user from change-password / update-user / delete-user etc. `/signup` redirects to `/login`.
+- `components/dashboard/DemoBanner.tsx` is shown on all dashboard pages for the demo user only.
+- To create another real admin: set `ALLOW_SIGNUP=true` temporarily (or run a script like `create-demo-user.ts`), then remove it.
+- Never commit `.env`. Use `.env.example` as the template.
+
 ## 8. Working agreements
 - Windows line endings (CRLF) are used in many files - preserve them when editing.
 - Next.js here is a newer version than most training data: check `node_modules/next/dist/docs/` first (see AGENTS.md).
@@ -85,3 +98,4 @@ These are real-world identifiers, not branding, so they were not invented/replac
 ## 9. Changelog
 - 2026-11-26: Rebrand Aristo -> PropertyHub (name, logo, palette, copy, favicon, this file).
 - 2026-12-04: Reviews are now STATIC (`data/testimonials.json` -> `services/testimonial-service.ts` `getTestimonials()`); Google Places code, rating header and "View all Google reviews" button removed. Reels badge moved from card top to above the title (was covering thumbnail headline). Aristo leftovers cleaned (image renamed `propertyhub-why-choose.jpeg`, old logos deleted, team text, contact map comment).
+- 2026-12-04: Added read-only DEMO MODE for recruiters (section 10): demo login button, `requireAdminWrite()` guard on all write actions + upload route, public sign-up disabled, demo banner, `scripts/create-demo-user.ts`, `.env.example`.

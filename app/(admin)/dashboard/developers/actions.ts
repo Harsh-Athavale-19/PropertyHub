@@ -1,6 +1,7 @@
 "use server";
 
 import prisma from "@/lib/prisma";
+import { requireAdminWrite } from "@/lib/session";
 import { makeSlug } from "@/lib/slugify";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
@@ -17,6 +18,7 @@ type DeveloperFormData = {
 
 // Create a new Developer
 export async function createDeveloper(data: DeveloperFormData) {
+  await requireAdminWrite();
   // Basic duplicate check: don't allow two developers with the exact same name
   const existingDeveloper = await prisma.developer.findFirst({
     where: { name: data.name },
@@ -46,6 +48,7 @@ export async function createDeveloper(data: DeveloperFormData) {
 
 // Update an existing Developer
 export async function updateDeveloper(id: string, data: DeveloperFormData) {
+  await requireAdminWrite();
   // Duplicate check, but ignore the current record itself
   const existingDeveloper = await prisma.developer.findFirst({
     where: {
@@ -79,6 +82,7 @@ export async function updateDeveloper(id: string, data: DeveloperFormData) {
 
 // Delete a Developer
 export async function deleteDeveloper(id: string) {
+  await requireAdminWrite();
   const projectCount = await prisma.project.count({
     where: { developerId: id },
   });

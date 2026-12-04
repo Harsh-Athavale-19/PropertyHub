@@ -1,6 +1,7 @@
 "use server";
 
 import prisma from "@/lib/prisma";
+import { requireAdminWrite } from "@/lib/session";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { makeSlug } from "@/lib/slugify";
@@ -13,6 +14,7 @@ type BlogFormData = {
 };
 
 export async function createBlog(data: BlogFormData) {
+  await requireAdminWrite();
   const slug = makeSlug(data.title);
 
   // Duplicate check on both title and slug
@@ -41,6 +43,7 @@ export async function createBlog(data: BlogFormData) {
 }
 
 export async function updateBlog(id: string, data: BlogFormData) {
+  await requireAdminWrite();
   const slug = makeSlug(data.title);
 
   const existingBlog = await prisma.blog.findFirst({
@@ -70,6 +73,7 @@ export async function updateBlog(id: string, data: BlogFormData) {
 }
 
 export async function deleteBlog(id: string) {
+  await requireAdminWrite();
   await prisma.blog.delete({ where: { id } });
   revalidatePath("/dashboard/blogs");
 }

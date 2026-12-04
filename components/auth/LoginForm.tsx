@@ -66,6 +66,33 @@ export default function LoginForm() {
     router.refresh();
   }
 
+  // One-click login into the read-only demo account (for recruiters / visitors).
+  // The demo credentials are public on purpose; the account cannot change data.
+  async function handleDemoLogin() {
+    const demoEmail = process.env.NEXT_PUBLIC_DEMO_EMAIL;
+    const demoPassword = process.env.NEXT_PUBLIC_DEMO_PASSWORD;
+
+    if (!demoEmail || !demoPassword) {
+      alert("Demo login is not configured.");
+      return;
+    }
+
+    setLoading(true);
+    const { error } = await authClient.signIn.email({
+      email: demoEmail,
+      password: demoPassword,
+    });
+    setLoading(false);
+
+    if (error) {
+      alert(error.message);
+      return;
+    }
+
+    router.push("/dashboard");
+    router.refresh();
+  }
+
   return (
     <div>
       {/* Small heading with an icon */}
@@ -152,9 +179,19 @@ export default function LoginForm() {
         </div>
       )}
 
-      <p className={styles.footerText}>
-        Don&apos;t have an account? <Link href="/signup">Sign up</Link>
-      </p>
+      {/* Public read-only demo for recruiters / visitors */}
+      <div className="text-center mt-3">
+        <div className="small text-muted mb-2">Just exploring?</div>
+        <button
+          type="button"
+          className="btn btn-outline-dark w-100"
+          onClick={handleDemoLogin}
+          disabled={loading}
+        >
+          <i className="fa-solid fa-eye me-2"></i>
+          View Admin Dashboard Demo (read-only)
+        </button>
+      </div>
     </div>
   );
 }

@@ -36,6 +36,7 @@ export default function Sidebar({ user }: { user: SidebarUser }) {
     <div className="sidebar">
       <div className="sidebar-brand">
         <img
+          className="img-fluid"
           src="/assets/images/logo/propertyhub-logo-white.png"
           alt=""
           height={"80px"}

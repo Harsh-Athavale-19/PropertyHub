@@ -1,6 +1,7 @@
 "use server";
 
 import prisma from "@/lib/prisma";
+import { requireAdminWrite } from "@/lib/session";
 import { makeSlug } from "@/lib/slugify";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
@@ -14,6 +15,7 @@ type AgentFormData = {
 };
 
 export async function createAgent(data: AgentFormData) {
+  await requireAdminWrite();
   const existingAgent = await prisma.agent.findFirst({
     where: { name: data.name },
   });
@@ -39,6 +41,7 @@ export async function createAgent(data: AgentFormData) {
 }
 
 export async function updateAgent(id: string, data: AgentFormData) {
+  await requireAdminWrite();
   const existingAgent = await prisma.agent.findFirst({
     where: { name: data.name, NOT: { id } },
   });
@@ -66,6 +69,7 @@ export async function updateAgent(id: string, data: AgentFormData) {
 }
 
 export async function deleteAgent(id: string) {
+  await requireAdminWrite();
   await prisma.agent.delete({ where: { id } });
   revalidatePath("/dashboard/agents");
 }

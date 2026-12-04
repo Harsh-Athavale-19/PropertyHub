@@ -1,6 +1,7 @@
 "use server";
 
 import prisma from "@/lib/prisma";
+import { requireAdminWrite } from "@/lib/session";
 import { makeSlug } from "@/lib/slugify";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
@@ -14,6 +15,7 @@ type LocationFormData = {
 };
 
 export async function createLocation(data: LocationFormData) {
+  await requireAdminWrite();
   const existingLocation = await prisma.location.findFirst({
     where: { name: data.name },
   });
@@ -40,6 +42,7 @@ export async function createLocation(data: LocationFormData) {
 }
 
 export async function updateLocation(id: string, data: LocationFormData) {
+  await requireAdminWrite();
   const existingLocation = await prisma.location.findFirst({
     where: { name: data.name, NOT: { id } },
   });
@@ -67,6 +70,7 @@ export async function updateLocation(id: string, data: LocationFormData) {
 }
 
 export async function deleteLocation(id: string) {
+  await requireAdminWrite();
   const projectCount = await prisma.project.count({
     where: { locationId: id },
   });
