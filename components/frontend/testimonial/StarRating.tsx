@@ -11,11 +11,11 @@ function StarRating({ rating }: { rating: number }) {
         <i
           key={`full-${i}`}
           className="bi bi-star-fill"
-          style={{ color: "#FBBC04" }}
+          style={{ color: "#C5A46D" }}
         ></i>
       ))}
       {hasHalfStar && (
-        <i className="bi bi-star-half" style={{ color: "#FBBC04" }}></i>
+        <i className="bi bi-star-half" style={{ color: "#C5A46D" }}></i>
       )}
       {Array.from({ length: emptyStars }).map((_, i) => (
         <i

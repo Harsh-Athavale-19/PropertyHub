@@ -1,10 +1,10 @@
 export const COMPANY = {
   name: "PropertyHub",
-  website: "https://aristouniversal.com",
-  email: "info@aristouniversal.com", 
-  phone: "+919130307464", // TODO: your real phone number
-  address: "B 408 & 409, Mahaavir Icon, Plot 89 & 90, Sector 15, CBD Belapur, Navi Mumbai 400614.",
-  mahaReraNo: "A51700036861",
+  website: "https://example.in",
+  email: "info@example.com", 
+  phone: "+91000000000", // TODO: your real phone number
+  address: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minima ducimus ea accusamus quam a placeat.",
+  mahaReraNo: "A000000000",
   grievanceOfficer: "TODO: Name of grievance officer",
   jurisdiction: "Mumbai, Maharashtra",
   lastUpdated: "24 September 2026",

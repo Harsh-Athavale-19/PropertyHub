@@ -8,7 +8,7 @@ import SidebarSubmenu from "../sidebar-panel/SidebarSubmenu";
 const menuItems = [
   { id: 1, title: "About", link: "/about" },
   { id: 2, title: "Services", link: "/services" },
-  { id: 3, title: "Our Executive Team", link: "/team" },
+  // { id: 3, title: "Our Executive Team", link: "/team" },
   { id: 4, title: "Blog", link: "/blog" },
   {
     id: 5,

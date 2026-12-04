@@ -8,7 +8,8 @@
   background: #111;
   /* box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25); */
   transform: scale(1);
-  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+  transition:
+    transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
     box-shadow 0.35s ease;
 }
 
@@ -34,7 +35,7 @@
 .thumbnailFallback {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, #142438, #304B68);
+  background: linear-gradient(135deg, #142438, #304b68);
 }
 
 .overlay {
@@ -49,9 +50,8 @@
 }
 
 .tag {
-  position: absolute;
-  top: 12px;
-  left: 12px;
+  display: inline-block;
+  margin-bottom: 6px;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.08em;

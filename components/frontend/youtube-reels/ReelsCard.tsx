@@ -21,8 +21,6 @@ const ReelsCard = ({ reel, onClick }: ReelsCardProps) => {
 
       <div className={styles.overlay} />
 
-      <div className={styles.tag}>{reel.tag}</div>
-
       <div className={styles.playButton}>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="white">
           <path d="M8 5v14l11-7z" />
@@ -30,6 +28,7 @@ const ReelsCard = ({ reel, onClick }: ReelsCardProps) => {
       </div>
 
       <div className={styles.titleWrap}>
+        <span className={styles.tag}>{reel.tag}</span>
         <p className={styles.titleText}>{reel.title}</p>
       </div>
     </div>

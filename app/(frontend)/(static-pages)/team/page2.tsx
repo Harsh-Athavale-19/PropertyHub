@@ -20,8 +20,8 @@ const teamMembers = [
     designation: "Director - Project Development",
     image: "/assets/images/innerpages/teams/navin.jpg",
     bio: [
-      "In 1993, Mr. Navin G. Rochani, eldest son of Mr. Gurnomal T. Rochani, joined the company, infusing it with fresh perspectives and initiatives. Recognizing the potential for expansion, he diversified the business into construction and founded Aristo Builders & Developers. Under his leadership, the company has successfully completed four notable projects: Aristo Avenue, Aristo Bliss, Aristo Classic, and Aristo Divine.",
-      "With a passion for excellence, Mr. Navin's primary focus within Aristo Builders & Developers lies in project development. He meticulously oversees each stage of construction, ensuring that both architectural integrity and aesthetic appeal are seamlessly integrated into every project. Through his vision and dedication, Aristo Builders & Developers has earned a reputation for delivering high-quality developments that exceed expectations.",
+      "In 1993, Mr. Navin G. Rochani, eldest son of Mr. Gurnomal T. Rochani, joined the company, infusing it with fresh perspectives and initiatives. Recognizing the potential for expansion, he diversified the business into construction and founded PropertyHub. Under his leadership, the company has successfully completed four notable projects: Avenue, Bliss, Classic, and Divine.",
+      "With a passion for excellence, Mr. Navin's primary focus within PropertyHub lies in project development. He meticulously oversees each stage of construction, ensuring that both architectural integrity and aesthetic appeal are seamlessly integrated into every project. Through his vision and dedication, PropertyHub has earned a reputation for delivering high-quality developments that exceed expectations.",
     ],
   },
   {

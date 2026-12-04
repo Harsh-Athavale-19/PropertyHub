@@ -13,7 +13,7 @@ const WhyChooseUs = () => {
             height={685}
             priority
             className="w-100 h-100 cover"
-            src={"/assets/images/home/aristo-why-choose.jpeg"}
+            src={"/assets/images/home/propertyhub-why-choose.jpeg"}
             alt="why chosse"
           />
           {/* <Link href="/">

@@ -52,7 +52,7 @@ Fonts were NOT changed (Poppins + DM Sans via `next/font` in `app/(frontend)/lay
 - `propertyhub-logo-white.png` - navy parts turned white, gold kept (dark backgrounds: footer, dashboard sidebar, auth page)
 - Source file given by client: `Elegant_PropertyHub_Real_Estate_Logo.png`
 - `app/favicon.ico`, `app/apple-icon.png` - building mark on a navy tile
-- Old `aristo-logo*.png` files are no longer referenced (safe to delete).
+- Old `aristo-logo*.png` files were deleted (unused).
 
 ## 6. Content changes made
 - All visible "Aristo Real Estate Consultants / Aristo" -> "PropertyHub" (header, footer, copyright,
@@ -66,14 +66,14 @@ Fonts were NOT changed (Poppins + DM Sans via `next/font` in `app/(frontend)/lay
 These are real-world identifiers, not branding, so they were not invented/replaced:
 - Email/domain `info@aristouniversal.com`, `https://aristouniversal.com`
   (`lib/legal-info.ts`, `components/frontend/common/footer/ContactMeta.tsx`)
-- Social links (Facebook, Instagram, LinkedIn, YouTube, X, Threads) still point to Aristo handles
+- Social links (Facebook, Instagram, LinkedIn, YouTube, X, Threads) are generic placeholder URLs (no Aristo handles) - add real PropertyHub handles
   (`components/frontend/common/header/HeaderIcons.tsx`, `.../footer/Social.tsx`)
 - Phone, address, MahaRERA no. `A51700036861`, "grievance officer: TODO" (`lib/legal-info.ts`)
-- Team page history: "Aristo Builders & Developers" and completed projects "Aristo Avenue / Bliss /
-  Classic / Divine" are historical proper names; founders' story, "established 1999", "forty years".
+- Team page founders' story, "established 1999", "forty years" (Aristo names removed from `team/page2.tsx`).
 - Hero tagline "Turning Dreams Into Address" (`components/frontend/home/hero/Hero.tsx`)
-- Image filename `aristo-why-choose.jpeg` (and the photo itself), `birla-taranya.webp` banner
-- Existing database content (blogs, agents, testimonials in `data/testimonials.json`) may mention Aristo.
+- `birla-taranya.webp` banner (third-party project)
+- Existing database content (blogs, agents) may still mention Aristo - check in dashboard.
+- `prisma/migrations/20260713161921_aristo_projects_schema` folder name kept: renaming breaks Prisma migration history.
 - Google Maps embed on contact page still points to the old office location (same address).
 
 ## 8. Working agreements
@@ -84,3 +84,4 @@ These are real-world identifiers, not branding, so they were not invented/replac
 
 ## 9. Changelog
 - 2026-11-26: Rebrand Aristo -> PropertyHub (name, logo, palette, copy, favicon, this file).
+- 2026-12-04: Reviews are now STATIC (`data/testimonials.json` -> `services/testimonial-service.ts` `getTestimonials()`); Google Places code, rating header and "View all Google reviews" button removed. Reels badge moved from card top to above the title (was covering thumbnail headline). Aristo leftovers cleaned (image renamed `propertyhub-why-choose.jpeg`, old logos deleted, team text, contact map comment).
