@@ -16,6 +16,7 @@ import DefaultHeader from "@/components/frontend/common/header/DefaultHeader";
 import MobileMenu from "@/components/frontend/common/mobile-menu/MobileMenu";
 import Footer from "@/components/frontend/common/footer";
 import ContactModal from "@/components/frontend/common/popup/ContactModal";
+import AdminDemoBadge from "@/components/frontend/common/AdminDemoBadge";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -61,6 +62,7 @@ export default function RootLayout({
       <BootstrapClient />
 
       <ContactModal />
+      <AdminDemoBadge />
     </>
   );
 }

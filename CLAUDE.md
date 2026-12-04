@@ -79,7 +79,7 @@ These are real-world identifiers, not branding, so they were not invented/replac
 ## 10. Demo mode (read-only admin for recruiters) - added 2026-12-04
 This is the ONE intentional functional addition after the rebrand (owner asked for it).
 Goal: portfolio visitors/recruiters can see the admin dashboard but cannot change anything.
-- "View Admin Dashboard Demo" button on `/login` (`components/auth/LoginForm.tsx`) + "Admin Demo" link in footer (`components/frontend/common/footer/Copyright.tsx`) log in as the public demo user.
+- "View Admin Dashboard Demo" button on `/login` (`components/auth/LoginForm.tsx`) + gold "Admin Demo" pill in footer (`Copyright.tsx`) + floating "View Admin Demo" badge on all public pages (`components/frontend/common/AdminDemoBadge.tsx`, mounted in `app/(frontend)/layout.tsx`) log in as the public demo user.
 - Demo user = email in `NEXT_PUBLIC_DEMO_EMAIL` (default `demo@propertyhub.com`), password `NEXT_PUBLIC_DEMO_PASSWORD`. Public on purpose. Created once with `npx tsx scripts/create-demo-user.ts`.
 - `lib/demo.ts`: `DEMO_EMAIL`, `isDemoEmail()`. `lib/session.ts`: `requireAdminWrite()` = must be logged in AND not demo.
 - EVERY write server action (`app/(admin)/dashboard/*/actions.ts`: create/update/delete) calls `await requireAdminWrite()` first. Any NEW write action must do the same.
